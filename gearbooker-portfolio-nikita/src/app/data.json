@@ -1,0 +1,62 @@
+{
+  "beruflichePraxis": [
+    {
+      "start": "2025.01",
+      "end": "fortlaufend",
+      "organisation": "JC Eventtechnik GmbH",
+      "titel": "Mediengestalter",
+      "beschreibung": "Koordination der Marketingabteilung mit direkter Personalverantwortung für zwei Mitarbeiter, Strategische Planung von digitalen Marketingmaßnahmen (Instagram, Newsblog), Konzeption und Gestaltung von internen und externen Printmedien (Broschüren, Datenblätter, Streuartikel), Durchführung von Produktfotografie, Anfertigung von Grafik, Bewegtbilder und Motion Graphics nach Auftrag, Pflege der Wordpress-Homepage"
+    },
+    {
+      "start": "2023.09",
+      "end": "2023.12",
+      "organisation": "Sedruck KG",
+      "titel": "Webentwickler und Drucker",
+      "beschreibung": "Frontendwebentwicklung mittels JSP, Mitarbeit in der Druckvorstufe, Druckproduktion und Qualitätssicherung"
+    },
+    {
+      "start": "2019.05",
+      "end": "2023.06",
+      "organisation": "Selbstständig",
+      "titel": "Kommunikationsdesigner und Medienkünstler",
+      "beschreibung": "Ganzheitliche gestalterische Betreuung verschiedenster klein- bis mittelständische Unternehmen unterschiedlichster Branchen. Anfertigung von digitalen sowie analogen Medien, Konzeption und Weiterführung von CIs, Planung und Durchführung von aufwändigen Video- und Fotoarbeiten. Künstlerische Auseinandersetzung mit interaktiven, digitalen Systemen und Spiel zwischen Licht und Ton"
+    },
+    {
+      "start": "2018.08",
+      "end": "2019.05",
+      "organisation": "Conntac GmbH",
+      "titel": "Kommunikationsdesigner",
+      "beschreibung": "Anfertigung von Vektorgrafiken, Printmedien und Motion Graphics im besonderen Kontext des Lottie-Frameworks"
+    },
+    {
+      "start": "2017.02",
+      "end": "2018.05",
+      "organisation": "PMS Crew",
+      "titel": "Bühnenbauer",
+      "beschreibung": "Auf- und Abbau von Klein- und Großveranstaltungen im Raum Deutschland, insbesondere für Veranstaltungen im Raum Bayern"
+    }
+  ],
+  "bildung": [
+    {
+      "start": "2017.10",
+      "end": "2023.03",
+      "organisation": "Fachhochschule Augsburg",
+      "titel": "Interaktive Medien, Bachelor of Arts (Note: 1,7)",
+      "beschreibung": ""
+    },
+    {
+      "start": "2019.09",
+      "end": "2020.02",
+      "organisation": "Den Haagse Hogeschool",
+      "titel": "Auslandssemester, European Project Semester",
+      "beschreibung": "Gestaltung und Entwicklung des Webauftritts für die Universitätsinterne Arbeitsgruppe „Circular Economy"
+    },
+    {
+      "start": "2024.03",
+      "end": "2024.09",
+      "organisation": "Devhaus Bootcamp #12",
+      "titel": "Frontend-Webentwicklung Fortbildung",
+      "beschreibung": "in Leipzig"
+    }
+  ]
+}
